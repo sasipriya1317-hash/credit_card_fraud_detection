@@ -1,1 +1,3 @@
-# credit_card_fraud_detection
+git add .
+git commit -m "added readme"
+git push
